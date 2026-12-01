@@ -1,0 +1,18 @@
+# Node
+node_modules/
+.env
+
+# Python
+__pycache__/
+.venv/
+
+# .NET
+bin/
+obj/
+temp-build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
